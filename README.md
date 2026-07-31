@@ -25,5 +25,10 @@ needs `jq`. Downloads are verified against `checksums.txt` before install.
 
 Overrides: `VIBE_REPO` (default `Artiikk/Kanban-installer`), `VIBE_INSTALL_DIR`.
 
+## API reference
+
+See [API_REFERENCE.md](API_REFERENCE.md) for the supported installer entry
+points and the GitHub release operations they perform.
+
 > Canonical source for these scripts lives in `frontend/scripts/` of the main
 > repo; keep this mirror in sync when they change.
